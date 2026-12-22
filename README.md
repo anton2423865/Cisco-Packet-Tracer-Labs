@@ -46,4 +46,4 @@ Three links bundled towards each access switch.
 
 ---
 
-**Anton Abby** · [LinkedIn](https://www.linkedin.com/in/anton-abby/) · [GitHub](https://github.com/anton2423865) · [Email](mailto:antonabby11@gmail.com)
+**Anton Abby** · [LinkedIn](https://www.linkedin.com/in/anton-abby/) · [GitHub](https://github.com/anton2423865) ·
