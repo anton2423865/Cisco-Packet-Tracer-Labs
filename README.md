@@ -4,10 +4,10 @@ Hands-on networking labs built while studying for CCNA.
 
 | # | Lab | File |
 |---|---|---|
-| 1 | Basic Network Topology | [`basic topology.pkt`](basic-topology.pkt) |
+| 1 | Basic Network Topology | [`basic topology.pkt`](basic%20topology.pkt) |
 | 2 | VLAN Configuration | [`vlan.pkt`](vlan.pkt) |
 | 3 | Inter-VLAN Routing | [`intervlan.pkt`](intervlan.pkt) |
-| 4 | Port Security | [`port_security.pkt`](port_security.pkt) |
+| 4 | Port Security | [`port security.pkt`](port%20security.pkt) |
 | 5 | EtherChannel (PAgP) | [`pagp.pkt`](pagp.pkt) |
 
 Download a file and open it in Cisco Packet Tracer.
@@ -18,31 +18,31 @@ Download a file and open it in Cisco Packet Tracer.
 
 Connecting routers, switches and PCs.
 
-![Basic Network Topology topology](images/basic topology.png)
+![Basic Network Topology](basic-topology.png)
 
 ## 2. VLAN Configuration
 
 Six PCs on one switch.
 
-![VLAN Configuration topology](images/vlan.png)
+![VLAN Configuration topology](vlan.png)
 
 ## 3. Inter-VLAN Routing
 
 A router and two switches serving three networks.
 
-![Inter-VLAN Routing topology](images/intervlan.png)
+![Inter-VLAN Routing topology](intervlan.png)
 
 ## 4. Port Security
 
 An unauthorised PC connected in place of the real one.
 
-![Port Security topology](images/portsecurity.png)
+![Port Security topology](port-security.png)
 
 ## 5. EtherChannel (PAgP)
 
 Three links bundled towards each access switch.
 
-![EtherChannel (PAgP) topology](images/pagp.png)
+![EtherChannel (PAgP) topology](pagp.png)
 
 ---
 
