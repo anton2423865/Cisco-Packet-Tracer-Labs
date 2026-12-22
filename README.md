@@ -4,7 +4,7 @@ Hands-on networking labs built while studying for CCNA.
 
 | # | Lab | File |
 |---|---|---|
-| 1 | Basic Network Topology | [`basic-topology.pkt`](basic-topology.pkt) |
+| 1 | Basic Network Topology | [`basic topology.pkt`](basic-topology.pkt) |
 | 2 | VLAN Configuration | [`vlan.pkt`](vlan.pkt) |
 | 3 | Inter-VLAN Routing | [`intervlan.pkt`](intervlan.pkt) |
 | 4 | Port Security | [`port_security.pkt`](port_security.pkt) |
@@ -18,7 +18,7 @@ Download a file and open it in Cisco Packet Tracer.
 
 Connecting routers, switches and PCs.
 
-![Basic Network Topology topology](images/basic-topology.png)
+![Basic Network Topology topology](images/basic topology.png)
 
 ## 2. VLAN Configuration
 
@@ -36,7 +36,7 @@ A router and two switches serving three networks.
 
 An unauthorised PC connected in place of the real one.
 
-![Port Security topology](images/port-security.png)
+![Port Security topology](images/portsecurity.png)
 
 ## 5. EtherChannel (PAgP)
 
